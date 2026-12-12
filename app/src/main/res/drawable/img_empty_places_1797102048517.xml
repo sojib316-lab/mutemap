@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <path
+        android:fillColor="#0A1229"
+        android:pathData="M0,0h240v240h-240z" />
+    <!-- Radar rings -->
+    <path
+        android:strokeColor="#2DD4BF"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M120,30 a90,90 0 1,0 0.01,0 Z" />
+    <path
+        android:strokeColor="#155E63"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M120,60 a60,60 0 1,0 0.01,0 Z" />
+    <path
+        android:strokeColor="#155E63"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M120,90 a30,30 0 1,0 0.01,0 Z" />
+    <!-- Map pin -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M120,72 C104,72 92,84 92,100 C92,120 120,150 120,150 C120,150 148,120 148,100 C148,84 136,72 120,72 Z" />
+    <path
+        android:fillColor="#0A1229"
+        android:pathData="M120,86 a14,14 0 1,0 0.01,0 Z" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M110,110 L130,90" />
+</vector>
